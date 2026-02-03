@@ -1,0 +1,17 @@
+# Cache (downloaded files)
+data/cache/
+
+# Generated output
+data/output/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp

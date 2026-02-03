@@ -1,0 +1,33 @@
+No.,Call Type,Contact Alias,Call ID
+1,All Call,All Call,16777215
+2,Group Call,Ukraine,255
+3,Group Call,Ukraine Nacional,2555
+4,Group Call,Ukraine EchoLink,2556
+5,Group Call,Ukraine Emerg,2559
+6,Group Call,Kyiv city,25501
+7,Group Call,Vinnytsia region,25502
+8,Group Call,Volyn region,25503
+9,Group Call,Dnipro region,25504
+10,Group Call,Donetsk region,25505
+11,Group Call,Zhytomyr region,25506
+12,Group Call,Zakarpattia reg,25507
+13,Group Call,Zaporizhia reg,25508
+14,Group Call,Iv-Frankivsk reg,25509
+15,Group Call,Kyiv region,25510
+16,Group Call,Kropyvnytskyi,25512
+17,Group Call,Luhansk region,25513
+18,Group Call,Lviv region,25514
+19,Group Call,Mykolaiv region,25515
+20,Group Call,Odesa region,25516
+21,Group Call,Poltava region,25517
+22,Group Call,Rivne region,25518
+23,Group Call,Sumy region,25519
+24,Group Call,Ternopil region,25520
+25,Group Call,Kharkiv region,25521
+26,Group Call,Kherson region,25522
+27,Group Call,Khmelnytskyi reg,25523
+28,Group Call,Cherkasy region,25524
+29,Group Call,Chernihiv region,25525
+30,Group Call,Chernivtsi reg,25526
+31,Group Call,Azimuth Lviv Cl,25577
+32,Individual Call,Ukraine Parrot,255997
